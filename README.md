@@ -11,7 +11,7 @@ The objective is to identify temperature trends, seasonal patterns, compare fore
 - Preprocess and prepare time-series data.
 - Build and compare multiple forecasting models.
 - Perform hyperparameter tuning and model evaluation.
-- Generate a 12-month temperature forecast with 95% prediction intervals.
+- Generate a 12-month future temperature forecast with 95% prediction intervals.
 
 ## Technologies Used
 - Python
@@ -22,14 +22,14 @@ The objective is to identify temperature trends, seasonal patterns, compare fore
 - XGBoost
 - Jupyter Notebook
 
-## Machine Learning & Forecasting Models
-1. SARIMA
-2. Holt-Winters Exponential Smoothing
-3. Linear Regression
-4. Random Forest Regressor
-5. Gradient Boosting Regressor
-6. XGBoost Regressor
-7. SARIMAX
+## Forecasting Models
+- SARIMA
+- Holt-Winters Exponential Smoothing
+- Linear Regression
+- Random Forest Regressor
+- Gradient Boosting Regressor
+- XGBoost Regressor
+- SARIMAX
 
 ## Project Workflow
 1. Dataset Collection and Understanding
@@ -41,44 +41,55 @@ The objective is to identify temperature trends, seasonal patterns, compare fore
 7. Hyperparameter Tuning
 8. Model Comparison and Evaluation
 9. Residual Diagnostics
-10. 12-Month Future Temperature Forecasting
+10. 12-Month Future Forecasting
 
 ## Evaluation Metrics
 - Mean Absolute Error (MAE)
 - Root Mean Squared Error (RMSE)
 - R² Score
-
-Additional evaluation includes rolling-origin backtesting, Diebold-Mariano testing, and prediction interval coverage analysis.
+- Rolling-Origin Backtesting
+- Diebold-Mariano Test
+- Prediction Interval Coverage
 
 ## Dataset
-Monthly Mean Air Temperature Dataset provided for the DataMites AI Capstone Project (PRAICP-1003).
+Monthly Mean Air Temperature Dataset provided for the DataMites AI Capstone Project.
 
-Dataset contains:
+**Features:**
 - `Month`: Monthly observation date.
 - `Mean_temp`: Average monthly air temperature.
 
 ## How to Run
-1. Clone this repository:
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-2. Install the required dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Open the Jupyter Notebook:
-   ```bash
-   jupyter notebook
-   ```
-4. Run the notebook cells sequentially.
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ReddyLeelaGude/PRAICP-1003-Air-Temperature-Time-Series-Forecasting.git
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Open the project notebook and execute the cells sequentially.
 
 ## Expected Outcome
-A comparative analysis of multiple forecasting approaches and a 12-month forecast of future monthly mean air temperatures, supported by prediction intervals.
+A comparative analysis of forecasting models and a 12-month prediction of future monthly mean air temperatures with prediction intervals.
 
 ## Project Information
 - **Project Code:** PRAICP-1003
-- **Project Type:** Artificial Intelligence Capstone Project
+- **Project Type:** AI Capstone Project
 - **Domain:** Time Series Forecasting
 
 ## Author
-Reddy Leela Gude
+**Reddy Leela**
+
+## GitHub Repository
+[Air Temperature Time Series Forecasting](https://github.com/ReddyLeelaGude/PRAICP-1003-Air-Temperature-Time-Series-Forecasting)
